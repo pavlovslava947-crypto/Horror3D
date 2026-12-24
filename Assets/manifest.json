@@ -1,6 +1,6 @@
 {
   "pack": "Антарктический комплект «Восток-6» / PS1 Horror Assets",
-  "version": "1.1",
+  "version": "1.2",
   "language": "ru",
   "style": [
     "PS1",
@@ -25,10 +25,10 @@
   },
   "totals": {
     "models": 7,
-    "triangles": 18057,
-    "vertices": 11538,
-    "fbx_bytes": 841156,
-    "unique_atlases": 7
+    "triangles": 22605,
+    "vertices": 15197,
+    "fbx_bytes": 964868,
+    "unique_atlases": 8
   },
   "recommended_import": {
     "unity": {
@@ -100,8 +100,76 @@
     {
       "file": "Previews/10_station_door_open.png",
       "title": "Станция и дверь в сборе: дверь повёрнута на −66° вокруг оси петель"
+    },
+    {
+      "file": "Previews/11_interior_corridor.png",
+      "title": "Интерьер: центральный коридор и лестница"
+    },
+    {
+      "file": "Previews/12_interior_room.png",
+      "title": "Интерьер: радиорубка"
+    },
+    {
+      "file": "Previews/13_interior_overview.png",
+      "title": "Интерьер станции — обзорный лист"
     }
   ],
+  "station_interior": {
+    "included_in_fbx": "FBX/01_Station_Vostok6_Exterior.fbx",
+    "floors": 2,
+    "rooms_total": 12,
+    "rooms_per_floor": 6,
+    "corridor_free_size_m": [
+      23.6,
+      1.7
+    ],
+    "doorways_per_floor": 6,
+    "doorway_clear_size_m": [
+      0.95,
+      2.05
+    ],
+    "exterior_door_opening_m": {
+      "x": [
+        3.175,
+        4.425
+      ],
+      "z_top": 4.3,
+      "wall_thickness_m": 0.2
+    },
+    "floor_levels_z_m": {
+      "ground": 2.22,
+      "upper": 5.34,
+      "roof_interior": 8.35
+    },
+    "stair": {
+      "steps": 18,
+      "rise_m": 0.1733,
+      "run_m": 0.19,
+      "width_m": 0.78,
+      "x_range_m": [
+        -10.84,
+        -7.42
+      ],
+      "y_range_m": [
+        0.055,
+        0.835
+      ],
+      "upper_floor_opening": {
+        "x": [
+          -10.84,
+          -7.42
+        ],
+        "y": [
+          0.03,
+          0.85
+        ]
+      }
+    },
+    "atlas": "Textures/station_interior.png",
+    "material_slot": 1,
+    "light_fixtures": "геометрия светильников и светящиеся пиксели на текстуре; реальный свет и emission добавляются в движке",
+    "unity_collision_setup": "Mesh Collider на объекте станции, Convex = OFF, Is Trigger = OFF; дверь — отдельный Mesh/Box Collider, вращаемый вместе с полотном."
+  },
   "verification": {
     "all_passed": true,
     "tool": "Blender 5.3.1",
@@ -110,11 +178,11 @@
   "assets": [
     {
       "key": "station",
-      "title": "Станция «Восток-6» — наружный комплекс",
+      "title": "Станция «Восток-6» — экстерьер и двухэтажный интерьер",
       "fbx": "FBX/01_Station_Vostok6_Exterior.fbx",
       "object": "SM_Station_Vostok6_Exterior",
-      "triangles": 11915,
-      "vertices": 7901,
+      "triangles": 16463,
+      "vertices": 11560,
       "dimensions_m": [
         34.0723,
         15.483,
@@ -130,7 +198,7 @@
         5.982,
         16.2825
       ],
-      "material_count": 1,
+      "material_count": 2,
       "uv_layers": 1,
       "atlas": {
         "file": "Textures/station.png",
@@ -140,20 +208,41 @@
         "color_space": "sRGB",
         "pbr": false
       },
-      "fbx_bytes": 439724,
-      "fbx_sha256": "5590bf09af54e677e2140e30d24d93b69e3851446de3aa290907cfb2259297bb",
+      "fbx_bytes": 563436,
+      "fbx_sha256": "ab47a531155a26c32e0cdd5db3568d345cb364fb47e852334463bd6b8734e88c",
       "rigged": false,
       "animated": false,
       "verified_roundtrip": true,
-      "description_ru": "Наружный комплекс антарктической станции «Восток-6»: приподнятый корпус на стальных опорах, обшивка с тёплыми окнами, открытый дверной проём с рамой и тёмным тамбуром, входной трап с навесом, дизель-генераторный блок, радиорубка, антенна-тарелка, решётчатая мачта с Яги, вентиляция, громкоговоритель, лестница, сосульки и снежные заносы. Дверное полотно, ручка и петли вынесены в отдельный FBX 07.",
+      "description_ru": "Станция «Восток-6» целиком: наружный комплекс с приподнятым корпусом на опорах, обшивкой, трапом с навесом, дизельным блоком, радиорубкой, антенной, мачтой, вентиляцией, громкоговорителем, лестницей, сосульками и снежными заносами — и полноценный двухэтажный интерьер: 12 помещений, центральный коридор, лестница из 18 ступеней с проёмом в перекрытии, окна, светильники, таблички, трубы и реальный сквозной дверной проём. Дверное полотно, ручка и петли вынесены в отдельный FBX 07.",
       "reference": "Оригинальный дизайн по мотивам советской станции «Восток»; вымышленное обозначение «Восток-6».",
-      "scope": "Только экстерьер и снежный диорамный подиум; внутренние помещения не входят. Дверь съёмная (FBX 07); проём за ней — тёмная живописная ниша, не проходимый интерьер.",
+      "scope": "Экстерьер и проходимый интерьер в одном FBX. Два материала: внешний атлас station.png и интерьерный атлас station_interior.png. Дверь съёмная (FBX 07). Коллизии и освещение Unity настраиваются в движке.",
       "origin": "Центр подошвы снежного подиума на уровне его верхней плоскости (Z=0).",
       "previews": [
         "Previews/00_overview.png",
         "Previews/01_station_vostok6.png",
         "Previews/08_station_rear.png",
-        "Previews/10_station_door_open.png"
+        "Previews/10_station_door_open.png",
+        "Previews/11_interior_corridor.png",
+        "Previews/12_interior_room.png",
+        "Previews/13_interior_overview.png"
+      ],
+      "atlases": [
+        {
+          "file": "Textures/station.png",
+          "size_px": 512,
+          "embedded_in_fbx": true,
+          "filter_recommended": "Point / Nearest",
+          "color_space": "sRGB",
+          "pbr": false
+        },
+        {
+          "file": "Textures/station_interior.png",
+          "size_px": 512,
+          "embedded_in_fbx": true,
+          "filter_recommended": "Point / Nearest",
+          "color_space": "sRGB",
+          "pbr": false
+        }
       ]
     },
     {
