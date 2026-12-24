@@ -1,0 +1,464 @@
+{
+  "pack": "Антарктический комплект «Восток-6» / PS1 Horror Assets",
+  "version": "1.1",
+  "language": "ru",
+  "style": [
+    "PS1",
+    "low-poly",
+    "single low-res atlas per asset",
+    "nearest/point sampling",
+    "15-bit inspired previews"
+  ],
+  "units": "metres (1 unit = 1 m)",
+  "coordinate_system": {
+    "blender": {
+      "up": "+Z",
+      "front": "-Y",
+      "origin": "footprint centre on floor / snow top; door origin = hinge axis at leaf bottom"
+    },
+    "fbx_export": {
+      "format": "FBX 7.4 binary",
+      "up": "+Y",
+      "forward": "-Z",
+      "unit_scale_option": "FBX_SCALE_UNITS"
+    }
+  },
+  "totals": {
+    "models": 7,
+    "triangles": 18057,
+    "vertices": 11538,
+    "fbx_bytes": 841156,
+    "unique_atlases": 7
+  },
+  "recommended_import": {
+    "unity": {
+      "texture_filter": "Point (no filter)",
+      "aniso": 0,
+      "mipmaps": "off or very low",
+      "sRGB": true,
+      "generate_colliders": false,
+      "animation_type": "None",
+      "scale_factor": 1.0
+    },
+    "godot": {
+      "texture_filter": "Nearest",
+      "mipmaps": "off",
+      "fbx_scale": 1.0
+    },
+    "unreal": {
+      "texture_filter": "Nearest",
+      "mip_gen": "NoMipmaps",
+      "import_uniform_scale": 1.0,
+      "import_materials": true
+    }
+  },
+  "previews": [
+    {
+      "file": "Previews/00_overview.png",
+      "title": "Обзор всего комплекта"
+    },
+    {
+      "file": "Previews/00_props_overview.png",
+      "title": "Обзор пяти предметов"
+    },
+    {
+      "file": "Previews/01_station_vostok6.png",
+      "title": "Станция «Восток-6» — главный ракурс"
+    },
+    {
+      "file": "Previews/02_table_lab.png",
+      "title": "Стол «СТОЛ-04»"
+    },
+    {
+      "file": "Previews/03_chair_tube.png",
+      "title": "Стул «ИК-12»"
+    },
+    {
+      "file": "Previews/04_bed_cot.png",
+      "title": "Койка «К-07»"
+    },
+    {
+      "file": "Previews/05_telephone_rotary.png",
+      "title": "Телефон «ТА-68 / В-6»"
+    },
+    {
+      "file": "Previews/06_nightstand_t19.png",
+      "title": "Тумбочка «Т-19»"
+    },
+    {
+      "file": "Previews/07_furniture_set.png",
+      "title": "Комплект мебели в сборе"
+    },
+    {
+      "file": "Previews/08_station_rear.png",
+      "title": "Станция — вид с тыла"
+    },
+    {
+      "file": "Previews/09_door_station.png",
+      "title": "Дверь станции — отдельный FBX (origin на петлях)"
+    },
+    {
+      "file": "Previews/10_station_door_open.png",
+      "title": "Станция и дверь в сборе: дверь повёрнута на −66° вокруг оси петель"
+    }
+  ],
+  "verification": {
+    "all_passed": true,
+    "tool": "Blender 5.3.1",
+    "method": "Round-trip import of every final FBX into a factory-clean scene; counts, dimensions, transforms, UVs, embedded texture and topology checked."
+  },
+  "assets": [
+    {
+      "key": "station",
+      "title": "Станция «Восток-6» — наружный комплекс",
+      "fbx": "FBX/01_Station_Vostok6_Exterior.fbx",
+      "object": "SM_Station_Vostok6_Exterior",
+      "triangles": 11915,
+      "vertices": 7901,
+      "dimensions_m": [
+        34.0723,
+        15.483,
+        16.5225
+      ],
+      "bounds_min_m": [
+        -18.0723,
+        -9.501,
+        -0.24
+      ],
+      "bounds_max_m": [
+        16.0,
+        5.982,
+        16.2825
+      ],
+      "material_count": 1,
+      "uv_layers": 1,
+      "atlas": {
+        "file": "Textures/station.png",
+        "size_px": 512,
+        "embedded_in_fbx": true,
+        "filter_recommended": "Point / Nearest",
+        "color_space": "sRGB",
+        "pbr": false
+      },
+      "fbx_bytes": 439724,
+      "fbx_sha256": "5590bf09af54e677e2140e30d24d93b69e3851446de3aa290907cfb2259297bb",
+      "rigged": false,
+      "animated": false,
+      "verified_roundtrip": true,
+      "description_ru": "Наружный комплекс антарктической станции «Восток-6»: приподнятый корпус на стальных опорах, обшивка с тёплыми окнами, открытый дверной проём с рамой и тёмным тамбуром, входной трап с навесом, дизель-генераторный блок, радиорубка, антенна-тарелка, решётчатая мачта с Яги, вентиляция, громкоговоритель, лестница, сосульки и снежные заносы. Дверное полотно, ручка и петли вынесены в отдельный FBX 07.",
+      "reference": "Оригинальный дизайн по мотивам советской станции «Восток»; вымышленное обозначение «Восток-6».",
+      "scope": "Только экстерьер и снежный диорамный подиум; внутренние помещения не входят. Дверь съёмная (FBX 07); проём за ней — тёмная живописная ниша, не проходимый интерьер.",
+      "origin": "Центр подошвы снежного подиума на уровне его верхней плоскости (Z=0).",
+      "previews": [
+        "Previews/00_overview.png",
+        "Previews/01_station_vostok6.png",
+        "Previews/08_station_rear.png",
+        "Previews/10_station_door_open.png"
+      ]
+    },
+    {
+      "key": "table",
+      "title": "Лабораторный стол «СТОЛ-04»",
+      "fbx": "FBX/02_Table_Lab.fbx",
+      "object": "SM_Table_Lab",
+      "triangles": 638,
+      "vertices": 402,
+      "dimensions_m": [
+        1.34,
+        0.7,
+        0.7625
+      ],
+      "bounds_min_m": [
+        -0.67,
+        -0.35,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.67,
+        0.35,
+        0.7625
+      ],
+      "material_count": 1,
+      "uv_layers": 1,
+      "atlas": {
+        "file": "Textures/table.png",
+        "size_px": 256,
+        "embedded_in_fbx": true,
+        "filter_recommended": "Point / Nearest",
+        "color_space": "sRGB",
+        "pbr": false
+      },
+      "fbx_bytes": 50028,
+      "fbx_sha256": "6b5f329e8239f3397ca1430162fe6509c657787f1c9acecf7b36eb5f13fbc0fb",
+      "rigged": false,
+      "animated": false,
+      "verified_roundtrip": true,
+      "description_ru": "Лабораторный стол «СТОЛ-04» на стальном каркасе: светлый ламинированный верх с кольцами от кружек и выцветшими следами, три ящика справа, металлические ручки, задняя панель, бирка инвентаря.",
+      "reference": "Собирательный образ советской лабораторной/полевой мебели 1980-х.",
+      "scope": "Отдельный предмет мебели; без предметов на столешнице.",
+      "origin": "Центр проекции корпуса на пол (Z=0); передняя сторона — −Y.",
+      "previews": [
+        "Previews/02_table_lab.png",
+        "Previews/07_furniture_set.png"
+      ]
+    },
+    {
+      "key": "chair",
+      "title": "Стул на трубчатом каркасе «ИК-12»",
+      "fbx": "FBX/03_Chair_Tube.fbx",
+      "object": "SM_Chair_Tube",
+      "triangles": 724,
+      "vertices": 422,
+      "dimensions_m": [
+        0.465,
+        0.5445,
+        0.9046
+      ],
+      "bounds_min_m": [
+        -0.2325,
+        -0.2425,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.2325,
+        0.302,
+        0.9046
+      ],
+      "material_count": 1,
+      "uv_layers": 1,
+      "atlas": {
+        "file": "Textures/chair.png",
+        "size_px": 256,
+        "embedded_in_fbx": true,
+        "filter_recommended": "Point / Nearest",
+        "color_space": "sRGB",
+        "pbr": false
+      },
+      "fbx_bytes": 50188,
+      "fbx_sha256": "ea414a36019a6b51744b65c86a2d8875751518762227187548c89222f928418f",
+      "rigged": false,
+      "animated": false,
+      "verified_roundtrip": true,
+      "description_ru": "Стул «ИК-12» на трубчатом стальном каркасе: потёртое зелёное виниловое сиденье и спинка, разрыв обивки с загнутым клапаном на передней части сиденья, трафаретный номер, болты и резиновые наконечники.",
+      "reference": "Собирательный образ советского учрежденческого стула.",
+      "scope": "Отдельный предмет мебели; статичный, без анимации.",
+      "origin": "Центр проекции на пол (Z=0); передняя сторона — −Y.",
+      "previews": [
+        "Previews/03_chair_tube.png",
+        "Previews/07_furniture_set.png"
+      ]
+    },
+    {
+      "key": "bed",
+      "title": "Койка «К-07»",
+      "fbx": "FBX/04_Bed_Cot.fbx",
+      "object": "SM_Bed_Cot",
+      "triangles": 1906,
+      "vertices": 1169,
+      "dimensions_m": [
+        0.986,
+        1.987,
+        1.038
+      ],
+      "bounds_min_m": [
+        -0.493,
+        -0.997,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.493,
+        0.99,
+        1.038
+      ],
+      "material_count": 1,
+      "uv_layers": 1,
+      "atlas": {
+        "file": "Textures/bed.png",
+        "size_px": 512,
+        "embedded_in_fbx": true,
+        "filter_recommended": "Point / Nearest",
+        "color_space": "sRGB",
+        "pbr": false
+      },
+      "fbx_bytes": 116908,
+      "fbx_sha256": "c1bb53e0c954fff49c33b0ccc800ad0e9a623d6472db2d670785e797c39f4251",
+      "rigged": false,
+      "animated": false,
+      "verified_roundtrip": true,
+      "description_ru": "Односпальная железная койка «К-07»: крашеный трубчатый каркас с шишечками, пружинящие рейки, полосатый матрас, подушка, смятая простыня, шерстяное одеяло в полоску с подогнутым краем и тканевой биркой.",
+      "reference": "Собирательный образ советской больничной/барачной койки.",
+      "scope": "Статичная low-poly геометрия ткани (без симуляции одеяла); койка целиком.",
+      "origin": "Центр проекции каркаса на пол (Z=0); изголовье направлено в +Y, стоп-край к зрителю (−Y).",
+      "previews": [
+        "Previews/04_bed_cot.png",
+        "Previews/07_furniture_set.png"
+      ]
+    },
+    {
+      "key": "phone",
+      "title": "Телефон «ТА-68 / В-6»",
+      "fbx": "FBX/05_Telephone_Rotary.fbx",
+      "object": "SM_Telephone_Rotary",
+      "triangles": 1292,
+      "vertices": 700,
+      "dimensions_m": [
+        0.3104,
+        0.219,
+        0.1795
+      ],
+      "bounds_min_m": [
+        -0.1895,
+        -0.112,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.1209,
+        0.107,
+        0.1795
+      ],
+      "material_count": 1,
+      "uv_layers": 1,
+      "atlas": {
+        "file": "Textures/phone.png",
+        "size_px": 256,
+        "embedded_in_fbx": true,
+        "filter_recommended": "Point / Nearest",
+        "color_space": "sRGB",
+        "pbr": false
+      },
+      "fbx_bytes": 77116,
+      "fbx_sha256": "474f003fe3552d16768c3b571b8b9d6f3ba13c094f9d2a665ba4abc6cb68ea9d",
+      "rigged": false,
+      "animated": false,
+      "verified_roundtrip": true,
+      "description_ru": "Настольный телефон с вращающимся диском в духе советского ТА-68: кремовый бакелитовый корпус, тёмная трубка, 10 пальцевых отверстий с цифрами, металлический ограничитель, красная кнопка, номерная карточка «01» и витой шнур из геометрии (13 витков).",
+      "reference": "Оригинальная стилизация под советский дисковый телефон; обозначение «ТА-68 / В-6» декоративное.",
+      "scope": "Один статичный мешок: диск и трубка не вынесены в отдельные объекты; без анимации.",
+      "origin": "Центр основания (Z=0); передняя сторона — −Y. Шнур выходит влево до X≈−0.19 м.",
+      "previews": [
+        "Previews/05_telephone_rotary.png",
+        "Previews/07_furniture_set.png"
+      ],
+      "suggested_nightstand_offset_m": [
+        0.0,
+        0.0,
+        0.623
+      ]
+    },
+    {
+      "key": "nightstand",
+      "title": "Тумбочка «Т-19»",
+      "fbx": "FBX/06_Nightstand_T19.fbx",
+      "object": "SM_Nightstand_T19",
+      "triangles": 818,
+      "vertices": 494,
+      "dimensions_m": [
+        0.563,
+        0.559,
+        0.623
+      ],
+      "bounds_min_m": [
+        -0.27,
+        -0.331,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.293,
+        0.228,
+        0.623
+      ],
+      "material_count": 1,
+      "uv_layers": 1,
+      "atlas": {
+        "file": "Textures/nightstand.png",
+        "size_px": 256,
+        "embedded_in_fbx": true,
+        "filter_recommended": "Point / Nearest",
+        "color_space": "sRGB",
+        "pbr": false
+      },
+      "fbx_bytes": 63324,
+      "fbx_sha256": "d1fc4e5ebff45348bfd75e3126a0a656496c8e7eed9743ef729b6cfe11de27d7",
+      "rigged": false,
+      "animated": false,
+      "verified_roundtrip": true,
+      "description_ru": "Тумбочка «Т-19»: оливковый ламинат с потёртостями, выдвижной ящик с металлической ручкой, приоткрытая на 12.6° дверца на петлях, внутренние полки, эмалированная кружка и сложенное бельё, боковой поручень-полотенцедержатель, инвентарный ярлык.",
+      "reference": "Собирательный образ советской больничной/барачной тумбочки.",
+      "scope": "Отдельный предмет мебели. Верхняя плоскость свободна под телефон; габарит по глубине указан с учётом приоткрытой дверцы и поручня.",
+      "origin": "Центр проекции корпуса на пол (Z=0); передняя сторона — −Y. Верхняя плоскость: Z=0.623 м, 0.54 × 0.456 м.",
+      "previews": [
+        "Previews/06_nightstand_t19.png",
+        "Previews/07_furniture_set.png"
+      ]
+    },
+    {
+      "key": "door",
+      "title": "Дверь станции «Восток-6» — съёмное полотно",
+      "fbx": "FBX/07_Door_Vostok6_Station.fbx",
+      "object": "SM_Door_Vostok6_Station",
+      "triangles": 764,
+      "vertices": 450,
+      "dimensions_m": [
+        1.278,
+        0.217,
+        2.06
+      ],
+      "bounds_min_m": [
+        -0.028,
+        -0.1135,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.25,
+        0.1035,
+        2.06
+      ],
+      "material_count": 1,
+      "uv_layers": 1,
+      "atlas": {
+        "file": "Textures/door.png",
+        "size_px": 128,
+        "embedded_in_fbx": true,
+        "filter_recommended": "Point / Nearest",
+        "color_space": "sRGB",
+        "pbr": false
+      },
+      "fbx_bytes": 43868,
+      "fbx_sha256": "35024b2e2df845e2ba47571fbf9d35fb4f810633ff3e20ea5736a1e9f705616c",
+      "rigged": false,
+      "animated": false,
+      "verified_roundtrip": true,
+      "description_ru": "Съёмное стальное дверное полотно главного входа станции: наружная оранжевая сторона с окном, табличкой «ВХОД» и рычажной ручкой; внутренняя сторона с холодным окном, трафаретом «ВЫХОД» и круглой ручкой-кнопкой; три петли на оси origin, заклёпки, потёртости и ржавчина.",
+      "reference": "Оригинальная дверь для станции «Восток-6»; продолжение стиля входной группы станции.",
+      "scope": "Отдельный статичный меш. Готов к вращению вокруг вертикальной оси, проходящей через origin (ось петель). Без встроенной анимации и скриптов.",
+      "origin": "Ось петель у нижней кромки полотна (X=0, Y=0, Z=0). Полотно занимает X=0…1.25 м, Z=0…2.06 м; наружная сторона смотрит в −Y.",
+      "hinge_control": {
+        "axis_blender": "Z (локальная вертикальная ось через origin)",
+        "axis_fbx_y_up": "Y",
+        "rotation_degrees_range": [
+          -120,
+          0
+        ],
+        "closed_angle_deg": 0.0,
+        "open_angle_deg_suggested": -65.0,
+        "opening_direction": "Отрицательный угол вокруг локальной вертикальной оси открывает полотно наружу (перед станцией).",
+        "station_hinge_position_blender_m": [
+          3.175,
+          -4.151,
+          2.22
+        ],
+        "leaf_size_m": [
+          1.25,
+          0.075,
+          2.06
+        ],
+        "fit_note": "При закрытой двери (угол 0°) полотно встаёт в проём станции без зазоров; при −66° край проходит над площадкой перед трапом."
+      },
+      "previews": [
+        "Previews/09_door_station.png",
+        "Previews/10_station_door_open.png",
+        "Previews/00_overview.png"
+      ]
+    }
+  ]
+}

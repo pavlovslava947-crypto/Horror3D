@@ -1,0 +1,45 @@
+{
+  "method": "480x360 Eevee QA renders, backface culling on vs off",
+  "results": {
+    "station": {
+      "pixels_diff_gt14_pct": 0.0058,
+      "max_diff": 43.0
+    },
+    "station_rear": {
+      "pixels_diff_gt14_pct": 0.0023,
+      "max_diff": 33.0
+    },
+    "table": {
+      "pixels_diff_gt14_pct": 0.0,
+      "max_diff": 1.0
+    },
+    "chair": {
+      "pixels_diff_gt14_pct": 0.0,
+      "max_diff": 0.0
+    },
+    "bed": {
+      "pixels_diff_gt14_pct": 0.0376,
+      "max_diff": 47.0
+    },
+    "phone": {
+      "pixels_diff_gt14_pct": 0.0567,
+      "max_diff": 128.0
+    },
+    "nightstand": {
+      "pixels_diff_gt14_pct": 0.0,
+      "max_diff": 0.0
+    },
+    "door": {
+      "pixels_diff_gt14_pct": 0.0,
+      "max_diff": 9.0
+    },
+    "station_door_open": {
+      "pixels_diff_gt14_pct": 0.0,
+      "max_diff": 3.0
+    },
+    "group": {
+      "pixels_diff_gt14_pct": 0.0133,
+      "max_diff": 40.0
+    }
+  }
+}

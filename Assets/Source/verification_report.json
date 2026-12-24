@@ -1,0 +1,497 @@
+{
+  "all_passed": true,
+  "fbx_count": 7,
+  "blender_version": "5.3.1",
+  "results": [
+    {
+      "key": "station",
+      "file": "FBX/01_Station_Vostok6_Exterior.fbx",
+      "sha256": "5590bf09af54e677e2140e30d24d93b69e3851446de3aa290907cfb2259297bb",
+      "bytes": 439724,
+      "checks": {
+        "one_mesh": true,
+        "no_extra_objects": true,
+        "name": true,
+        "triangles": true,
+        "vertices": true,
+        "dimensions": true,
+        "identity_transform": true,
+        "one_material": true,
+        "one_uv_layer": true,
+        "uv_in_atlas": true,
+        "one_embedded_image": true,
+        "image_embedded": true,
+        "image_size_matches": true,
+        "no_zero_area_tris": true,
+        "no_loose_vertices": true,
+        "no_multi_face_edges": true,
+        "binary_fbx_7400": true,
+        "station_atlas_has_no_door_leaf_region": true,
+        "station_is_single_mesh_with_fixed_frame": true,
+        "station_has_no_geometry_inside_door_opening": true
+      },
+      "passed": true,
+      "reimported": {
+        "object": "SM_Station_Vostok6_Exterior",
+        "dimensions_m": [
+          34.0723,
+          15.483,
+          16.5225
+        ],
+        "triangles": 11915,
+        "vertices": 7901,
+        "material": "M_station_PS1_Atlas",
+        "image": "M_station_PS1_Atlas_albedo",
+        "image_px": [
+          512,
+          512
+        ],
+        "image_embedded": true,
+        "uv_range": [
+          0.005859,
+          0.240234,
+          0.990234,
+          0.994141
+        ],
+        "boundary_edges_open_sheets": 1357,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "extra_objects": [],
+        "world_bounds_min": [
+          -18.0723,
+          -9.501,
+          -0.24
+        ],
+        "world_bounds_max": [
+          16.0,
+          5.982,
+          16.2825
+        ],
+        "custom_properties": [
+          "asset",
+          "style",
+          "units"
+        ]
+      }
+    },
+    {
+      "key": "table",
+      "file": "FBX/02_Table_Lab.fbx",
+      "sha256": "6b5f329e8239f3397ca1430162fe6509c657787f1c9acecf7b36eb5f13fbc0fb",
+      "bytes": 50028,
+      "checks": {
+        "one_mesh": true,
+        "no_extra_objects": true,
+        "name": true,
+        "triangles": true,
+        "vertices": true,
+        "dimensions": true,
+        "identity_transform": true,
+        "one_material": true,
+        "one_uv_layer": true,
+        "uv_in_atlas": true,
+        "one_embedded_image": true,
+        "image_embedded": true,
+        "image_size_matches": true,
+        "no_zero_area_tris": true,
+        "no_loose_vertices": true,
+        "no_multi_face_edges": true,
+        "binary_fbx_7400": true
+      },
+      "passed": true,
+      "reimported": {
+        "object": "SM_Table_Lab",
+        "dimensions_m": [
+          1.34,
+          0.7,
+          0.7625
+        ],
+        "triangles": 638,
+        "vertices": 402,
+        "material": "M_table_PS1_Atlas",
+        "image": "M_table_PS1_Atlas_albedo",
+        "image_px": [
+          256,
+          256
+        ],
+        "image_embedded": true,
+        "uv_range": [
+          0.011719,
+          0.269531,
+          0.956844,
+          0.988281
+        ],
+        "boundary_edges_open_sheets": 4,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "extra_objects": [],
+        "world_bounds_min": [
+          -0.67,
+          -0.35,
+          -0.0
+        ],
+        "world_bounds_max": [
+          0.67,
+          0.35,
+          0.7625
+        ],
+        "custom_properties": [
+          "asset",
+          "style",
+          "units"
+        ]
+      }
+    },
+    {
+      "key": "chair",
+      "file": "FBX/03_Chair_Tube.fbx",
+      "sha256": "ea414a36019a6b51744b65c86a2d8875751518762227187548c89222f928418f",
+      "bytes": 50188,
+      "checks": {
+        "one_mesh": true,
+        "no_extra_objects": true,
+        "name": true,
+        "triangles": true,
+        "vertices": true,
+        "dimensions": true,
+        "identity_transform": true,
+        "one_material": true,
+        "one_uv_layer": true,
+        "uv_in_atlas": true,
+        "one_embedded_image": true,
+        "image_embedded": true,
+        "image_size_matches": true,
+        "no_zero_area_tris": true,
+        "no_loose_vertices": true,
+        "no_multi_face_edges": true,
+        "binary_fbx_7400": true
+      },
+      "passed": true,
+      "reimported": {
+        "object": "SM_Chair_Tube",
+        "dimensions_m": [
+          0.465,
+          0.5445,
+          0.9046
+        ],
+        "triangles": 724,
+        "vertices": 422,
+        "material": "M_chair_PS1_Atlas",
+        "image": "M_chair_PS1_Atlas_albedo",
+        "image_px": [
+          256,
+          256
+        ],
+        "image_embedded": true,
+        "uv_range": [
+          0.012156,
+          0.551219,
+          0.988281,
+          0.988281
+        ],
+        "boundary_edges_open_sheets": 10,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "extra_objects": [],
+        "world_bounds_min": [
+          -0.2325,
+          -0.2425,
+          -0.0
+        ],
+        "world_bounds_max": [
+          0.2325,
+          0.302,
+          0.9046
+        ],
+        "custom_properties": [
+          "asset",
+          "style",
+          "units"
+        ]
+      }
+    },
+    {
+      "key": "bed",
+      "file": "FBX/04_Bed_Cot.fbx",
+      "sha256": "c1bb53e0c954fff49c33b0ccc800ad0e9a623d6472db2d670785e797c39f4251",
+      "bytes": 116908,
+      "checks": {
+        "one_mesh": true,
+        "no_extra_objects": true,
+        "name": true,
+        "triangles": true,
+        "vertices": true,
+        "dimensions": true,
+        "identity_transform": true,
+        "one_material": true,
+        "one_uv_layer": true,
+        "uv_in_atlas": true,
+        "one_embedded_image": true,
+        "image_embedded": true,
+        "image_size_matches": true,
+        "no_zero_area_tris": true,
+        "no_loose_vertices": true,
+        "no_multi_face_edges": true,
+        "binary_fbx_7400": true
+      },
+      "passed": true,
+      "reimported": {
+        "object": "SM_Bed_Cot",
+        "dimensions_m": [
+          0.986,
+          1.987,
+          1.038
+        ],
+        "triangles": 1906,
+        "vertices": 1169,
+        "material": "M_bed_PS1_Atlas",
+        "image": "M_bed_PS1_Atlas_albedo",
+        "image_px": [
+          512,
+          512
+        ],
+        "image_embedded": true,
+        "uv_range": [
+          0.006016,
+          0.658203,
+          0.974609,
+          0.994141
+        ],
+        "boundary_edges_open_sheets": 206,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "extra_objects": [],
+        "world_bounds_min": [
+          -0.493,
+          -0.997,
+          -0.0
+        ],
+        "world_bounds_max": [
+          0.493,
+          0.99,
+          1.038
+        ],
+        "custom_properties": [
+          "asset",
+          "style",
+          "units"
+        ]
+      }
+    },
+    {
+      "key": "phone",
+      "file": "FBX/05_Telephone_Rotary.fbx",
+      "sha256": "474f003fe3552d16768c3b571b8b9d6f3ba13c094f9d2a665ba4abc6cb68ea9d",
+      "bytes": 77116,
+      "checks": {
+        "one_mesh": true,
+        "no_extra_objects": true,
+        "name": true,
+        "triangles": true,
+        "vertices": true,
+        "dimensions": true,
+        "identity_transform": true,
+        "one_material": true,
+        "one_uv_layer": true,
+        "uv_in_atlas": true,
+        "one_embedded_image": true,
+        "image_embedded": true,
+        "image_size_matches": true,
+        "no_zero_area_tris": true,
+        "no_loose_vertices": true,
+        "no_multi_face_edges": true,
+        "binary_fbx_7400": true
+      },
+      "passed": true,
+      "reimported": {
+        "object": "SM_Telephone_Rotary",
+        "dimensions_m": [
+          0.3104,
+          0.219,
+          0.1795
+        ],
+        "triangles": 1292,
+        "vertices": 700,
+        "material": "M_phone_PS1_Atlas",
+        "image": "M_phone_PS1_Atlas_albedo",
+        "image_px": [
+          256,
+          256
+        ],
+        "image_embedded": true,
+        "uv_range": [
+          0.011719,
+          0.199219,
+          0.917969,
+          0.988281
+        ],
+        "boundary_edges_open_sheets": 0,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "extra_objects": [],
+        "world_bounds_min": [
+          -0.1895,
+          -0.112,
+          -0.0
+        ],
+        "world_bounds_max": [
+          0.1209,
+          0.107,
+          0.1795
+        ],
+        "custom_properties": [
+          "asset",
+          "style",
+          "units"
+        ]
+      }
+    },
+    {
+      "key": "nightstand",
+      "file": "FBX/06_Nightstand_T19.fbx",
+      "sha256": "d1fc4e5ebff45348bfd75e3126a0a656496c8e7eed9743ef729b6cfe11de27d7",
+      "bytes": 63324,
+      "checks": {
+        "one_mesh": true,
+        "no_extra_objects": true,
+        "name": true,
+        "triangles": true,
+        "vertices": true,
+        "dimensions": true,
+        "identity_transform": true,
+        "one_material": true,
+        "one_uv_layer": true,
+        "uv_in_atlas": true,
+        "one_embedded_image": true,
+        "image_embedded": true,
+        "image_size_matches": true,
+        "no_zero_area_tris": true,
+        "no_loose_vertices": true,
+        "no_multi_face_edges": true,
+        "binary_fbx_7400": true
+      },
+      "passed": true,
+      "reimported": {
+        "object": "SM_Nightstand_T19",
+        "dimensions_m": [
+          0.563,
+          0.559,
+          0.623
+        ],
+        "triangles": 818,
+        "vertices": 494,
+        "material": "M_nightstand_PS1_Atlas",
+        "image": "M_nightstand_PS1_Atlas_albedo",
+        "image_px": [
+          256,
+          256
+        ],
+        "image_embedded": true,
+        "uv_range": [
+          0.011719,
+          0.183594,
+          0.988281,
+          0.988281
+        ],
+        "boundary_edges_open_sheets": 14,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "extra_objects": [],
+        "world_bounds_min": [
+          -0.27,
+          -0.331,
+          -0.0
+        ],
+        "world_bounds_max": [
+          0.293,
+          0.228,
+          0.623
+        ],
+        "custom_properties": [
+          "asset",
+          "style",
+          "units"
+        ]
+      }
+    },
+    {
+      "key": "door",
+      "file": "FBX/07_Door_Vostok6_Station.fbx",
+      "sha256": "35024b2e2df845e2ba47571fbf9d35fb4f810633ff3e20ea5736a1e9f705616c",
+      "bytes": 43868,
+      "checks": {
+        "one_mesh": true,
+        "no_extra_objects": true,
+        "name": true,
+        "triangles": true,
+        "vertices": true,
+        "dimensions": true,
+        "identity_transform": true,
+        "one_material": true,
+        "one_uv_layer": true,
+        "uv_in_atlas": true,
+        "one_embedded_image": true,
+        "image_embedded": true,
+        "image_size_matches": true,
+        "no_zero_area_tris": true,
+        "no_loose_vertices": true,
+        "no_multi_face_edges": true,
+        "binary_fbx_7400": true,
+        "door_origin_on_hinge_axis_at_bottom": true,
+        "door_hinge_custom_properties": true,
+        "door_textures_present": true,
+        "door_closed_mesh_is_watertight": true
+      },
+      "passed": true,
+      "reimported": {
+        "object": "SM_Door_Vostok6_Station",
+        "dimensions_m": [
+          1.278,
+          0.217,
+          2.06
+        ],
+        "triangles": 764,
+        "vertices": 450,
+        "material": "M_door_PS1_Atlas",
+        "image": "M_door_PS1_Atlas_albedo",
+        "image_px": [
+          128,
+          128
+        ],
+        "image_embedded": true,
+        "uv_range": [
+          0.023437,
+          0.117188,
+          0.695312,
+          0.976562
+        ],
+        "boundary_edges_open_sheets": 0,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "extra_objects": [],
+        "world_bounds_min": [
+          -0.028,
+          -0.1135,
+          -0.0
+        ],
+        "world_bounds_max": [
+          1.25,
+          0.1035,
+          2.06
+        ],
+        "custom_properties": [
+          "asset",
+          "closed_rotation_z_deg",
+          "hinge_axis_blender",
+          "hinge_axis_fbx",
+          "leaf_size_m",
+          "note",
+          "open_angle_deg_suggested",
+          "station_hinge_position_blender_m",
+          "style",
+          "units"
+        ]
+      }
+    }
+  ]
+}
