@@ -3,6 +3,9 @@ using UnityEngine.InputSystem;
 
 public class DoorSystem : MonoBehaviour
 {
+    [SerializeField] private AudioClip _openClip;
+    [SerializeField] private AudioClip _closeClip;
+    [SerializeField] private AudioSource _doorSource;
     [SerializeField] private InputActionReference _openAct;
     [SerializeField] private float _openSpeed = 5f;
     [SerializeField] private float _closeSpeed = 5f;
@@ -60,6 +63,11 @@ public class DoorSystem : MonoBehaviour
         if (Vector3.Distance(transform.position, _door.position) <= 2.3f)
         {
             _isOpen = !_isOpen;
+
+            AudioClip targetClip = _isOpen? _closeClip : _openClip;
+
+            _doorSource.clip = targetClip;
+            _doorSource.Play();
         }
     }
 }

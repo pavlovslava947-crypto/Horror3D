@@ -1,11 +1,13 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System;
 
 public class PhoneDialogue : MonoBehaviour
 {
     [SerializeField] private CameraLooker _looker;
     [SerializeField] private PlayerMover _playerMover;
+    [SerializeField] private LightController _lightController;
     [SerializeField] private DialigueNode _startNode;
     [SerializeField] private DialigueNode[] _nodes;
     [SerializeField] private TextMeshProUGUI _nameText;
@@ -13,6 +15,8 @@ public class PhoneDialogue : MonoBehaviour
     [SerializeField] private GameObject _dialoguePanel;
     [SerializeField] private AudioSource _audioSource;
     [SerializeField] private AudioClip _phoneClip;
+
+    public event Action StartQuest;
 
     private int _nodeCount = 0;
 
@@ -40,6 +44,7 @@ public class PhoneDialogue : MonoBehaviour
         _looker.enabled = false;
 
         _playerMover.enabled = false;
+        _lightController.enabled = false;
 
         ShowNode(_startNode);
     }
@@ -57,6 +62,9 @@ public class PhoneDialogue : MonoBehaviour
         if (_nodeCount >= _nodes.Length)
         {
             EndDialogue();
+
+            StartQuest?.Invoke();
+
             return;
         }
 
@@ -73,6 +81,7 @@ public class PhoneDialogue : MonoBehaviour
         Cursor.visible = false;
         _looker.enabled = true;
         _playerMover.enabled = true;
+        _lightController.enabled = true;
     }
 
     public void PlayCall(bool isPlaying)
