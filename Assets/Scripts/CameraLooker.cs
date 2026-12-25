@@ -37,4 +37,11 @@ public class CameraLooker : MonoBehaviour
     {
         _playerRb.MoveRotation(Quaternion.Euler(0f, _yaw, 0f)); 
     }
+
+    public void LookAt(Transform target)
+    {
+        Vector3 dir = target.position - transform.position;
+
+        transform.localRotation = Quaternion.LookRotation(dir);
+    }
 }

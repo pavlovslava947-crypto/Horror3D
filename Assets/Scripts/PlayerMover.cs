@@ -10,7 +10,7 @@ public class PlayerMover : MonoBehaviour
     private Vector2 _moveDir;
     private bool _isMoving;
 
-    void Start()
+    void OnEnable()
     {
         _moveAction.action.Enable();
 
