@@ -42,6 +42,6 @@ public class CameraLooker : MonoBehaviour
     {
         Vector3 dir = target.position - transform.position;
 
-        transform.localRotation = Quaternion.LookRotation(dir);
+        transform.rotation = Quaternion.LookRotation(dir);
     }
 }
